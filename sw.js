@@ -1,6 +1,6 @@
 /* Linear Relations — offline service worker (cache-first).
    Cache prefix lr9- only; never touch other apps on this origin. */
-var CACHE = 'lr9-v1';
+var CACHE = 'lr9-v2';
 var ASSETS = [
   './',
   './index.html',
